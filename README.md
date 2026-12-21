@@ -25,8 +25,8 @@ An interactive application demonstrating automated classification, duplicate det
 
 A digital solution designed to simplify recurring reporting activities, organize information, and reduce repetitive manual tasks.
 
-- 🌐 [Live Interactive Demo](YOUR_HUDDLE_DEMO_URL)
-- 💻 [GitHub Repository](YOUR_HUDDLE_REPOSITORY_URL)
+- [🌐 Live Demo](https://fredplacido.github.io/huddle-automation-tool/)
+- 💻 [GitHub Repository](https://github.com/fredplacido/huddle-automation-tool)
 
 ---
 
