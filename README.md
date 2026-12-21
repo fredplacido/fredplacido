@@ -18,12 +18,7 @@ My approach is simple: identify repetitive processes, understand the people usin
 - Microsoft Power Apps
 - Microsoft Power Automate
 - Microsoft SharePoint
-
-**Personal Application Development**
-- HTML
-- CSS
-- JavaScript
-- GitHub Pages
+- Microsoft Excel
 
 **Areas of Interest**
 - Quality Auditing
