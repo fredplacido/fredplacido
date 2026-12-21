@@ -28,6 +28,18 @@ A digital solution designed to simplify recurring reporting activities, organize
 - [🌐 Live Demo](https://fredplacido.github.io/huddle-automation-tool/)
 - 💻 [GitHub Repository](https://github.com/fredplacido/huddle-automation-tool)
 
+### 🔎 VGFinder | Quality Assurance Search Tool
+
+An interactive quality assurance search solution originally
+developed using Microsoft Power Apps, Microsoft Lists, and Power BI.
+
+Features multi-market navigation, violation group filtering,
+decision-based searches, and categorized case results.
+
+The public HTML demonstration uses synthetic data.
+- [🌐 Live Demo](https://fredplacido.github.io/VGFinder/)
+- [💻 GitHub Repository](https://github.com/fredplacido/VGFinder)
+
 ---
 
 ## 🛠️ Skills & Technologies
