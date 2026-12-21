@@ -65,4 +65,6 @@ My goal is to keep developing tools that make work more efficient, improve the u
 
 Explore my pinned repositories below to see my projects and interactive demonstrations.
 
+https://www.linkedin.com/in/fredericoplacido
+
 Thanks for visiting!
