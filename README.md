@@ -55,9 +55,10 @@ The public demonstration is an independent browser-based version using fictional
 
 ### 🔗 Explore the Project
 
-https://img.shields.io/badge/Live_Demo-Launch_Application-7500C0?style=for-the-badge](https://fredplacido.github.io/huddle-automation-tool/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Application-7500C0?style=for-the-badge)](https://fredplacido.github.io/huddle-automation-tool/)
 
-https://img.shields.io/badge/GitHub-View_Source-24292F?style=for-the-badge&logo=github](https://github.com/fredplacido/huddle-automation-tool)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-View_Source-24292F?style=for-the-badge&logo=github)](https://github.com/fredplacido/huddle-automation-tool)
+
 
 ---
 
