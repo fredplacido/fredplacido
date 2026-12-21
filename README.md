@@ -18,18 +18,17 @@ My approach is simple: identify repetitive processes, understand the people usin
 - Microsoft Power Apps
 - Microsoft Power Automate
 - Microsoft SharePoint
-- Power Fx
 
-**Application Development**
+**Personal Application Development**
 - HTML
 - CSS
 - JavaScript
 - GitHub Pages
 
 **Areas of Interest**
+- Quality Auditing
 - Workflow Automation
 - Process Improvement
-- UI/UX Design
 - Business Applications
 
 ---
