@@ -1,72 +1,68 @@
-# Hi, I'm Frederico
+# Hi, I'm Frederico 👋
 
-### Quality Auditing Associate | Power Platform & Workflow Automation
+### Quality Auditing | Workflow Automation | Digital Innovation
 
-📍 Lisbon, Portugal
+I'm a quality auditing professional based in Lisbon, Portugal, with a passion for building practical digital solutions that simplify processes, improve efficiency, and make information easier to manage.
 
-I work in Quality Auditing, where I combine operational knowledge with technology to develop practical solutions that simplify everyday work.
+My work combines operational knowledge, analytical thinking, automation, and application development.
 
-I'm particularly interested in **business process automation, application development, and user experience design**.
-
-My approach is simple: identify repetitive processes, understand the people using them, and build tools that make their work easier.
+I enjoy transforming everyday challenges into intuitive, functional tools.
 
 ---
 
-## 🚀 What I Work With
+## 🚀 Featured Projects
 
-**Business Automation**
+### 💜 EasyTrends
+**Workflow Automation & Trend Management**
+
+An interactive application demonstrating automated classification, duplicate detection, review workflows, trend management, and reporting.
+
+- [🌐 Live Demo](https://fredplacido.github.io/easytrends/)
+- [💻 GitHub Repository](https://github.com/fredplacido/easytrends)
+
+### 📊 Huddle Automation Tool
+**Reporting & Workflow Optimization**
+
+A digital solution designed to simplify recurring reporting activities, organize information, and reduce repetitive manual tasks.
+
+- 🌐 [Live Interactive Demo](YOUR_HUDDLE_DEMO_URL)
+- 💻 [GitHub Repository](YOUR_HUDDLE_REPOSITORY_URL)
+
+---
+
+## 🛠️ Skills & Technologies
+
+**Application Development**
 - Microsoft Power Apps
-- Microsoft Power Automate
+- Power Fx
+- HTML, CSS & JavaScript
+
+**Automation & Data**
 - Microsoft SharePoint
-- Microsoft Excel
-
-**Areas of Interest**
-- Quality Auditing
+- Microsoft 365
 - Workflow Automation
-- Process Improvement
-- Business Applications
+- Data Validation
+- Process Optimization
+
+**Professional Skills**
+- Quality Auditing
+- Analytical Thinking
+- Problem Solving
+- Continuous Improvement
+- UI/UX Design
 
 ---
 
-## 💼 Featured Project
+## 🎯 What Drives Me
 
-### Huddle Automation Tool
+I believe that meaningful innovation often starts with understanding a simple operational problem.
 
-**Less effort, less time, more impact.**
-
-A workflow automation solution designed to simplify recurring reporting and communication processes.
-
-The original solution was developed using Microsoft Power Apps, Power Automate, and SharePoint.
-
-The public demonstration is an independent browser-based version using fictional data.
-
-**Key features:**
-- Weekly reporting selection
-- Structured information generation
-- Email preparation
-- Multi-select configuration
-- Responsive interface
-
-### 🔗 Explore the Project
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Application-7500C0?style=for-the-badge)](https://fredplacido.github.io/huddle-automation-tool/)
-
-[![GitHub Repository](https://img.shields.io/badge/GitHub-View_Source-24292F?style=for-the-badge&logo=github)](https://github.com/fredplacido/huddle-automation-tool)
-
+My goal is to keep developing tools that make work more efficient, improve the user experience, and turn complex workflows into straightforward solutions.
 
 ---
 
-## 🎯 My Focus
+## 🔗 Connect With Me
 
-I'm interested in developing solutions that:
+Explore my pinned repositories below to see my projects and interactive demonstrations.
 
-- Reduce repetitive administrative tasks
-- Improve workflow efficiency
-- Make information easier to access and use
-- Create better experiences for the people using them
-
-I believe the best automation solutions are not necessarily the most complex, but the ones that solve real problems effectively.
-
----
-
-### Less effort. Better workflows. More impact.
+Thanks for visiting!
