@@ -26,7 +26,7 @@ An interactive application demonstrating automated classification, duplicate det
 A digital solution designed to simplify recurring reporting activities, organize information, and reduce repetitive manual tasks.
 
 - [🌐 Live Demo](https://fredplacido.github.io/huddle-automation-tool/)
-- 💻 [GitHub Repository](https://github.com/fredplacido/huddle-automation-tool)
+- [💻 GitHub Repository](https://github.com/fredplacido/huddle-automation-tool)
 
 ### 🔎 VGFinder | Quality Assurance Search Tool
 
@@ -40,6 +40,14 @@ The public HTML demonstration uses synthetic data.
 - [🌐 Live Demo](https://fredplacido.github.io/VGFinder/)
 - [💻 GitHub Repository](https://github.com/fredplacido/VGFinder)
 
+### 🎯 QuickQuiz | Quality-Driven Learning & Knowledge Assessment
+
+A quality-focused learning application co-developed using Microsoft Power Apps to support targeted knowledge assessments for analyst teams.
+
+QuickQuiz identifies each team's most frequent quality errors and selects relevant quiz questions to reinforce knowledge, address improvement areas, and support more effective quality coaching.
+
+- [🌐 Live Demo](https://fredplacido.github.io/QuickQuiz/)
+- [💻 GitHub Repository](https://github.com/fredplacido/QuickQuiz)
 ---
 
 ## 🛠️ Skills & Technologies
