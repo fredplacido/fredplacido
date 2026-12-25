@@ -54,8 +54,8 @@ QuickQuiz identifies each team's most frequent quality errors and selects releva
 
 **Application Development**
 - Microsoft Power Apps
+- Sharepoint
 - Power Fx
-- HTML, CSS & JavaScript
 
 **Automation & Data**
 - Microsoft SharePoint
